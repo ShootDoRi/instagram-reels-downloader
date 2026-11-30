@@ -35,12 +35,12 @@
     "package:win": "npm run tools:download && npm run build && electron-builder --win nsis --publish never"
   },
   "devDependencies": {
-    "@types/node": "^24.19.2",
-    "electron": "^45.0.0",
+    "@types/node": "^24.19.4",
+    "electron": "^45.5.0",
     "electron-builder": "^26.18.0",
     "electron-vite": "^6.0.0",
     "typescript": "^5.9.2",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   },
   "build": {
     "appId": "com.local.instagramreelsdownloader",
